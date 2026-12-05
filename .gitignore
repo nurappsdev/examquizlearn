@@ -25,6 +25,7 @@ ios/Flutter/ephemeral/
 .idea/
 
 # VS Code which you may wish to be included in version control, so this line
+.vscode
 # is commented out by default.
 
 # Flutter/Dart/Pub related
